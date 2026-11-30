@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Vibely</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Vibely.</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="profile.html">My Profile</a>
+            <a href="users.html">Discover</a>
+            <a href="notifications.html">Notifications</a>
+            <button id="logoutButton">Logout</button>
+        </div>
+    </nav>
+
+    <main class="profile-container">
+
+        <section class="profile-header">
+
+            <img
+                id="profileAvatar"
+                class="profile-avatar"
+                src="https://placehold.co/160x160?text=Vibely"
+                alt="Profile picture"
+            >
+
+            <img
+                id="profileImagePreview"
+                class="profile-image-preview"
+                src="https://placehold.co/160x160?text=Vibely"
+                alt="Profile picture"
+            >
+
+            <h1 id="profileName">Loading...</h1>
+            <p id="profileUsername"></p>
+            <p id="profileBio"></p>
+
+            <div class="profile-stats">
+
+                <div class="stat-item">
+                    <span id="postCount">0</span>
+                    <p>Posts</p>
+                </div>
+
+                <a href="#" id="followersLink" class="stat-item connection-link">
+                    <span id="followersCount">0</span>
+                    <p>Followers</p>
+                </a>
+
+                <a href="#" id="followingLink" class="stat-item connection-link">
+                    <span id="followingCount">0</span>
+                    <p>Following</p>
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="profile-image-upload">
+            <h3>Change Profile Picture</h3>
+
+            <input
+                type="file"
+                id="profileImageInput"
+                accept="image/jpeg,image/png,image/webp"
+            >
+
+            <button id="uploadProfileImageBtn" type="button">
+                Upload Profile Picture
+            </button>
+
+            <p id="imageUploadMessage"></p>
+        </section>
+
+        <section class="profile-edit-section">
+
+            <button id="editProfileBtn" type="button">
+                Edit Profile
+            </button>
+
+            <form id="editProfileForm" style="display:none;">
+
+                <label for="editName">Name</label>
+                <input
+                    type="text"
+                    id="editName"
+                    required
+                >
+
+                <label for="editBio">Bio</label>
+                <textarea id="editBio" rows="3"></textarea>
+
+                <button type="submit" id="saveProfileBtn">
+                    Save Changes
+                </button>
+
+                <button type="button" id="cancelEditBtn">
+                    Cancel
+                </button>
+
+            </form>
+
+            <p id="profileMessage"></p>
+
+        </section>
+
+        <section class="my-posts-section">
+            <h2>My Posts</h2>
+            <div id="myPosts"></div>
+        </section>
+
+    </main>
+
+    <script src="js/profile.js"></script>
+    <script src="js/profileImage.js"></script>
+
+</body>
+</html>

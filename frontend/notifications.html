@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notifications - Vibely</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h1 class="logo">Vibely.</h1>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="profile.html">My Profile</a>
+            <a href="users.html">Discover People</a>
+            <a href="notifications.html" class="active">Notifications</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <main class="notifications-page">
+
+        <div class="notifications-heading">
+            <div>
+                <h2>Notifications 🔔</h2>
+                <p>Stay updated with your Vibely activity.</p>
+            </div>
+
+            <button id="markAllReadBtn">
+                Mark All as Read
+            </button>
+        </div>
+
+        <div id="notificationMessage"></div>
+
+        <div id="notificationsList" class="notifications-list">
+            <p>Loading notifications...</p>
+        </div>
+
+    </main>
+
+    <script src="js/notifications.js"></script>
+
+</body>
+</html>

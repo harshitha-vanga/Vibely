@@ -1,0 +1,1683 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f2ff;
+    color: #29223b;
+}
+
+.navbar {
+    background: #6c3bd1;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 22px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 210px 1fr 230px;
+    gap: 22px;
+    align-items: start;
+}
+
+.sidebar,
+.right-sidebar,
+.welcome,
+.create-post,
+.post-card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(50, 30, 90, 0.07);
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #51436d;
+    padding: 13px 0;
+}
+
+.sidebar h3,
+.right-sidebar h3 {
+    margin-bottom: 15px;
+}
+
+.feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.welcome {
+    background: linear-gradient(120deg, #7546db, #a47bed);
+    color: white;
+}
+
+.welcome h2 {
+    margin-bottom: 10px;
+}
+
+.create-post h2,
+#posts h2 {
+    margin-bottom: 15px;
+}
+
+textarea,
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd3f5;
+    border-radius: 9px;
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+button {
+    background: #7041d1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 18px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #5426ad;
+}
+
+.post-card {
+    margin-bottom: 16px;
+}
+
+.post-card h3 {
+    margin-bottom: 5px;
+}
+
+.username {
+    color: #8b7b9f;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.post-content {
+    margin: 15px 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.like-button {
+    margin-bottom: 12px;
+}
+
+.comment-list {
+    border-top: 1px solid #eee7f8;
+    margin-top: 15px;
+    padding-top: 10px;
+}
+
+.comment-list p {
+    padding: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+#postMessage {
+    margin-top: 10px;
+    color: #5426ad;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar,
+    .right-sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* ============================= */
+/* VIBELY REGISTER AND LOGIN PAGE */
+/* ============================= */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    background: #f5f2ff;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(70, 40, 120, 0.12);
+}
+
+.auth-container .logo {
+    color: #7041d1;
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-container h2 {
+    font-size: 26px;
+    color: #29223b;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.auth-container p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.auth-container form {
+    width: 100%;
+}
+
+.auth-container input {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    margin: 12px 0;
+    border: 1px solid #ddd3f5;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+.auth-container input:focus {
+    border-color: #7041d1;
+}
+
+.auth-container button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    background: #7041d1;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-container button:hover {
+    background: #5426ad;
+}
+
+.auth-container a {
+    color: #7041d1;
+    font-weight: bold;
+}
+
+.auth-container .auth-links {
+    text-align: center;
+    margin-top: 18px;
+}
+
+@media (max-width: 480px) {
+    .auth-container {
+        padding: 25px 20px;
+    }
+}
+
+.profile-container {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.profile-card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #7041d1;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.profile-card h2 {
+    color: #29223b;
+    margin-bottom: 8px;
+}
+
+.profile-stats {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-top: 25px;
+}
+
+.profile-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.profile-stats strong {
+    font-size: 22px;
+    color: #7041d1;
+}
+
+.profile-posts {
+    margin-top: 30px;
+}
+
+.profile-posts h2 {
+    margin-bottom: 18px;
+}
+
+.profile-posts .post-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+}
+
+#editProfileBtn,
+#saveProfileBtn {
+    background: #7041d1;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#editProfileForm {
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+#editProfileForm input,
+#editProfileForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd3f5;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#editProfileForm textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+#cancelEditBtn {
+    background: #777;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Discover People Page */
+
+.users-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.users-container h2 {
+    color: #29223b;
+    margin-bottom: 10px;
+}
+
+.users-container > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.user-avatar {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #7041d1;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.user-info h3 {
+    color: #29223b;
+    margin-bottom: 5px;
+}
+
+.user-info p {
+    color: #777;
+    margin: 4px 0;
+    overflow-wrap: anywhere;
+}
+
+.user-info small {
+    color: #7041d1;
+    font-weight: bold;
+}
+
+.follow-btn {
+    background: #7041d1;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.follow-btn:hover {
+    background: #5426ad;
+}
+
+@media (max-width: 550px) {
+    .user-card {
+        flex-wrap: wrap;
+    }
+
+    .follow-btn {
+        width: 100%;
+    }
+}
+
+/* USER SEARCH */
+
+.user-search {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.user-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #ddd3f5;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+.user-search input:focus {
+    border-color: #7041d1;
+}
+
+.user-search button {
+    padding: 12px 22px;
+    background: #7041d1;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+#searchMessage {
+    color: #7041d1;
+    margin-bottom: 12px;
+}
+
+.users-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.users-container h2 {
+    color: #29223b;
+    margin-bottom: 10px;
+}
+
+.users-container > p {
+    color: #777;
+}
+
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.user-avatar {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #7041d1;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.user-info h3 {
+    color: #29223b;
+    margin-bottom: 5px;
+}
+
+.user-info p {
+    color: #777;
+    margin: 4px 0;
+    overflow-wrap: anywhere;
+}
+
+.user-info small {
+    color: #7041d1;
+    font-weight: bold;
+}
+
+.follow-btn {
+    background: #7041d1;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.follow-btn:hover,
+.user-search button:hover {
+    background: #5426ad;
+}
+
+@media (max-width: 550px) {
+    .user-search {
+        flex-direction: column;
+    }
+
+    .user-card {
+        flex-wrap: wrap;
+    }
+
+    .follow-btn {
+        width: 100%;
+    }
+}
+
+/* ==========================
+   VIBELY NOTIFICATIONS
+========================== */
+
+.notifications-page {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.notifications-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.notifications-heading h2 {
+    color: #5425a8;
+    margin-bottom: 8px;
+}
+
+.notifications-heading p {
+    color: #777;
+}
+
+#markAllReadBtn {
+    background: #6c3acb;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#markAllReadBtn:hover {
+    background: #5126a5;
+}
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.notification-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.notification-card.unread {
+    background: #f4efff;
+    border-left: 4px solid #6c3acb;
+}
+
+.notification-card.read {
+    opacity: 0.8;
+}
+
+.notification-icon {
+    font-size: 26px;
+    min-width: 35px;
+}
+
+.notification-details {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.notification-details p {
+    margin-bottom: 7px;
+    color: #333;
+}
+
+.notification-details small {
+    color: #888;
+}
+
+.notification-post {
+    margin: 7px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.read-btn {
+    background: #6c3acb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 11px;
+    cursor: pointer;
+}
+
+.read-label {
+    color: #777;
+    font-size: 13px;
+}
+
+.empty-notifications {
+    text-align: center;
+    background: white;
+    padding: 45px 20px;
+    border-radius: 12px;
+}
+
+.empty-notifications h3 {
+    color: #5425a8;
+    margin-bottom: 10px;
+}
+
+.empty-notifications p {
+    color: #777;
+}
+
+@media (max-width: 600px) {
+    .notifications-page {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    .notifications-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .notification-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+}
+
+/* DELETE POST BUTTON */
+
+.delete-post-btn {
+    background: #fff0f0;
+    color: #d93030;
+    border: 1px solid #ffd1d1;
+    padding: 8px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.delete-post-btn:hover {
+    background: #d93030;
+    color: white;
+}
+
+/* VIBELY PROFILE PICTURE */
+
+.profile-image-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.profile-picture {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #7545cc;
+    background: #f2edff;
+}
+
+#profileImageInput {
+    max-width: 100%;
+    padding: 10px;
+}
+
+#uploadProfileImageBtn {
+    background: #6c3acb;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#uploadProfileImageBtn:hover {
+    background: #5126a5;
+}
+
+#uploadProfileImageBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#imageUploadMessage {
+    color: #5425a8;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Hide old profile avatar */
+.profile-avatar {
+    display: none !important;
+}
+
+/* Home feed profile pictures */
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.feed-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #7545cc;
+}
+
+.avatar-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #7545cc;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.post-user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.post-user-info span {
+    color: #777;
+    font-size: 13px;
+}
+
+.feed-comment {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.comment-avatar {
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #7545cc;
+}
+
+.comment-content {
+    background: #f5f0ff;
+    padding: 10px 14px;
+    border-radius: 12px;
+    flex: 1;
+}
+
+.comment-content p {
+    margin: 5px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.post-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+/* Discover Users Page */
+
+.users-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.users-container > h2 {
+    color: #5126a5;
+    margin-bottom: 8px;
+}
+
+.user-search {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.user-search input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.user-search button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #6c3acb;
+    color: white;
+    cursor: pointer;
+}
+
+.users-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.discover-avatar {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #7545cc;
+}
+
+.avatar-fallback {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #7545cc;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.user-info h3 {
+    margin: 0 0 5px;
+    color: #333;
+}
+
+.user-info p {
+    margin: 4px 0;
+    overflow-wrap: anywhere;
+}
+
+.user-info p:nth-child(2) {
+    color: #777;
+    font-size: 13px;
+}
+
+.discover-bio {
+    font-size: 13px;
+    color: #555;
+}
+
+.follower-count {
+    font-size: 12px;
+    color: #7545cc;
+}
+
+.follow-btn {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 7px;
+    background: #6c3acb;
+    color: white;
+    cursor: pointer;
+}
+
+.follow-btn.following {
+    background: #eee7fa;
+    color: #5126a5;
+}
+
+.follow-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 650px) {
+    .users-list {
+        grid-template-columns: 1fr;
+    }
+
+    .user-card {
+        flex-wrap: wrap;
+    }
+
+    .user-search {
+        flex-direction: column;
+    }
+}
+
+/* Public User Profile */
+
+.public-profile-container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.public-profile-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.public-profile-picture {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #7545cc;
+}
+
+.public-profile-card h2 {
+    margin: 15px 0 5px;
+    color: #5126a5;
+}
+
+.public-profile-card p {
+    overflow-wrap: anywhere;
+}
+
+.public-profile-card #publicProfileUsername {
+    color: #777;
+}
+
+#publicFollowBtn {
+    background: #6c3acb;
+    color: white;
+    border: none;
+    padding: 11px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#publicFollowBtn.following {
+    background: #eee7fa;
+    color: #5126a5;
+}
+
+#publicFollowBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.public-profile-posts {
+    margin-top: 30px;
+}
+
+.public-profile-posts h2 {
+    color: #5126a5;
+    margin-bottom: 18px;
+}
+
+.public-post-date {
+    color: #888;
+    font-size: 13px;
+}
+
+/* Discover Search Bar */
+
+.users-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.users-container h1 {
+    color: #5126a5;
+    margin-bottom: 10px;
+}
+
+.user-search {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.user-search input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+.user-search input:focus {
+    border-color: #7545c5;
+}
+
+.user-search button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #6837b5;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.user-search button:hover {
+    background: #5126a5;
+}
+
+#searchMessage {
+    color: #666;
+    margin: 10px 0;
+}
+
+@media (max-width: 500px) {
+    .user-search {
+        flex-direction: column;
+    }
+}
+
+.discover-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.avatar-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #6837b5;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.user-info h3 {
+    margin: 0 0 5px;
+}
+
+.user-info p {
+    margin: 5px 0;
+}
+
+.public-profile-link {
+    color: #5126a5;
+    text-decoration: none;
+}
+
+.public-profile-link:hover {
+    text-decoration: underline;
+}
+
+.follow-btn {
+    background: #6837b5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.follow-btn.following {
+    background: #eee;
+    color: #5126a5;
+}
+
+.follow-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 550px) {
+    .user-card {
+        flex-wrap: wrap;
+    }
+}
+
+/* VIBELY DISCOVER SEARCH BAR */
+
+.users-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.users-container h1 {
+    color: #5126a5;
+    font-size: 30px;
+}
+
+.user-search {
+    display: flex !important;
+    width: 100%;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.user-search input {
+    display: block !important;
+    visibility: visible !important;
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    background: white;
+    color: #222;
+}
+
+.user-search button {
+    display: block !important;
+    visibility: visible !important;
+    padding: 14px 25px;
+    background: #6837b5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+@media(max-width: 550px) {
+    .user-search {
+        flex-direction: column;
+    }
+}
+
+/* Followers and Following */
+
+.connection-tabs {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.connection-tabs button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #eee;
+    color: #5126a5;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.connection-tabs button.active {
+    background: #6837b5;
+    color: white;
+}
+
+/* Clickable Profile Statistics */
+
+.connection-link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.connection-link:hover {
+    color: #6837b5;
+}
+
+.connection-link span {
+    font-weight: bold;
+}
+
+.connection-link p {
+    margin-top: 5px;
+}
+
+/* =================================
+   VIBELY PROFILE CONNECTIONS
+================================= */
+
+.profile-image-preview {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #6837b5;
+    display: block;
+    margin: 15px auto;
+}
+
+/* Hide old duplicate profile avatar */
+.profile-header .profile-avatar {
+    display: none !important;
+}
+
+.profile-stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    margin: 25px 0;
+}
+
+.stat-item {
+    text-align: center;
+    color: #333;
+}
+
+.stat-item span {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.stat-item p {
+    margin-top: 5px;
+}
+
+.connection-link {
+    text-decoration: none;
+    cursor: pointer;
+    color: inherit;
+}
+
+.connection-link:hover {
+    color: #6837b5;
+}
+
+.connection-link:hover span {
+    text-decoration: underline;
+}
+
+/* Connections tabs */
+
+.connection-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.connection-tabs button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #eee;
+    color: #5126a5;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.connection-tabs button.active {
+    background: #6837b5;
+    color: white;
+}
+
+/* Profile upload section */
+
+.profile-image-upload {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.profile-image-upload input {
+    margin: 10px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .profile-stats {
+        gap: 20px;
+    }
+
+    .connection-tabs {
+        flex-wrap: wrap;
+    }
+
+    .profile-image-preview {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+/* MY PROFILE - CENTERED COLUMN LAYOUT */
+
+.profile-container,
+.profile-content,
+.profile-page {
+    width: 100%;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Profile information */
+.profile-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Profile statistics */
+.profile-stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+/* Profile picture upload */
+.profile-image-section {
+    text-align: center;
+    margin: 25px auto;
+}
+
+/* Edit profile form */
+#editProfileForm {
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+/* Form labels */
+#editProfileForm label {
+    display: block;
+    margin: 12px 0 8px;
+}
+
+/* Form inputs */
+#editProfileForm input,
+#editProfileForm textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* My posts */
+#myPosts {
+    width: 100%;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .profile-container,
+    .profile-content,
+    .profile-page {
+        padding: 15px;
+    }
+
+    .profile-stats {
+        gap: 25px;
+    }
+}
+
+/* =================================
+   VIBELY PROFILE - COMPLETE BORDER
+================================= */
+
+.profile-container {
+    width: 90%;
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 35px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    border: 2px solid #d9c8ff;
+    border-radius: 20px;
+
+    box-shadow: 0 5px 25px rgba(80, 40, 150, 0.10);
+}
+
+/* Profile header */
+.profile-header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid #e5dcf8;
+}
+
+.profile-header h1 {
+    margin: 15px 0 5px;
+    color: #29213d;
+}
+
+.profile-header p {
+    margin: 8px 0;
+    color: #514568;
+}
+
+/* Profile picture */
+.profile-image-preview {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #7541d8;
+}
+
+/* Hide duplicate old avatar */
+.profile-avatar {
+    display: none !important;
+}
+
+/* Statistics */
+.profile-stats {
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+    margin: 30px 0 15px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    text-align: center;
+    text-decoration: none;
+    color: #29213d;
+}
+
+.stat-item span {
+    display: block;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.stat-item p {
+    margin-top: 5px;
+}
+
+/* Profile picture upload section */
+.profile-image-upload {
+    text-align: center;
+    padding: 25px 10px;
+    border-bottom: 1px solid #e5dcf8;
+}
+
+.profile-image-upload h3 {
+    margin-bottom: 20px;
+}
+
+.profile-image-upload input {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 15px auto;
+    padding: 12px;
+    border: 1px solid #d9c8ff;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Edit profile section */
+.profile-edit-section {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+.profile-edit-section label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: 600;
+}
+
+.profile-edit-section input,
+.profile-edit-section textarea {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d9c8ff;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.profile-edit-section textarea {
+    resize: vertical;
+}
+
+.profile-edit-section button,
+.profile-image-upload button {
+    margin-top: 15px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #7541d8;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.profile-edit-section button:hover,
+.profile-image-upload button:hover {
+    background: #5d2cba;
+}
+
+/* My Posts */
+.my-posts-section {
+    padding: 25px 10px;
+    border-top: 1px solid #e5dcf8;
+}
+
+.my-posts-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#myPosts {
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+}
+
+#myPosts .post-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #e1d5f7;
+    border-radius: 12px;
+    background: #faf8ff;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .profile-container {
+        width: 94%;
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .profile-stats {
+        gap: 25px;
+    }
+
+    .profile-edit-section {
+        padding: 10px;
+    }
+}

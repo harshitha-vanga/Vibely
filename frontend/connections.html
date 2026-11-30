@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connections - Vibely</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Vibely.</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="profile.html">My Profile</a>
+            <a href="users.html">Discover</a>
+            <a href="notifications.html">Notifications</a>
+            <button id="logoutButton">Logout</button>
+        </div>
+    </nav>
+
+    <main class="users-container">
+
+        <h1 id="connectionsTitle">Connections</h1>
+
+        <div class="connection-tabs">
+            <button id="followersTab">Followers</button>
+            <button id="followingTab">Following</button>
+        </div>
+
+        <p id="connectionsMessage"></p>
+
+        <div id="connectionsList" class="users-list"></div>
+
+    </main>
+
+    <script src="js/connections.js"></script>
+
+</body>
+</html>

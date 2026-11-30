@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Profile - Vibely</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Vibely.</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="profile.html">My Profile</a>
+            <a href="users.html">Discover</a>
+            <a href="notifications.html">Notifications</a>
+            <button id="logoutButton">Logout</button>
+        </div>
+    </nav>
+
+    <main class="profile-container">
+
+        <section class="profile-header">
+
+            <img
+                id="publicProfileImage"
+                class="profile-image-preview"
+                src="https://placehold.co/160x160?text=Vibely"
+                alt="User profile picture"
+            >
+
+            <h1 id="publicProfileName">Loading...</h1>
+
+            <p id="publicProfileUsername"></p>
+
+            <p id="publicProfileBio"></p>
+
+            <div class="profile-stats">
+
+                <div class="stat-item">
+                    <span id="publicPostCount">0</span>
+                    <p>Posts</p>
+                </div>
+
+                <a
+                    href="#"
+                    id="publicFollowersLink"
+                    class="stat-item connection-link"
+                >
+                    <span id="publicFollowersCount">0</span>
+                    <p>Followers</p>
+                </a>
+
+                <a
+                    href="#"
+                    id="publicFollowingLink"
+                    class="stat-item connection-link"
+                >
+                    <span id="publicFollowingCount">0</span>
+                    <p>Following</p>
+                </a>
+
+            </div>
+
+            <button id="publicFollowBtn" type="button">
+                Follow
+            </button>
+
+            <p id="publicProfileMessage"></p>
+
+        </section>
+
+        <section class="my-posts-section">
+            <h2>Posts</h2>
+            <div id="publicUserPosts"></div>
+        </section>
+
+    </main>
+
+    <script src="js/public-profile.js"></script>
+
+</body>
+</html>
