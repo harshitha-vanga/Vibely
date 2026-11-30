@@ -101,7 +101,25 @@ Open the `frontend` folder in VS Code and run `index.html` using the Live Server
 
 ## Screenshots
 
-See the `screenshots` folder for application screenshots.
+## Screenshots
+
+### 1. Login Page
+![Vibely Login](screenshots/login.png)
+
+### 2. Registration Page
+![Vibely Registration](screenshots/register.png)
+
+### 3. Home Feed
+![Vibely Home Feed](screenshots/home-feed.png)
+
+### 4. My Profile
+![Vibely Profile](screenshots/my-profile.png)
+
+### 5. Discover Users
+![Vibely Discover](screenshots/discover.png)
+
+### 6. Notifications
+![Vibely Notifications](screenshots/notifications.png)
 
 ## Project Purpose
 
